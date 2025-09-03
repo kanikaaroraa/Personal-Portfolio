@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kanika | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #000;
+      backdrop-filter: blur(10px);
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #ccc;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: #000;
+      color: #fff;
+      padding: 0 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      max-width: 700px;
+      color: #ddd;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .project-card {
+      background: #111;
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(255, 255, 255, 0.05);
+      padding: 30px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 16px rgba(255, 255, 255, 0.08);
+    }
+
+    .project-card h3 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      color: #ccc;
+    }
+
+    .contact p a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #000;
+      font-size: 0.9rem;
+      color: #aaa;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2rem;
+      }
+      header {
+        padding: 20px;
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2 style="color: white;">Kanika</h2>
+    <nav>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Hello, I'm Kanika.</h1>
+    <p>I’m an iOS and web developer with a design-first mindset, turning clean code into aesthetic experiences using SwiftUI and HTML/CSS — with a passion for building smooth, responsive, and meaningful user experiences.</p>
+  </section>
+
+  <section id="projects">
+    <h2 style="text-align: center; color: white;">Projects</h2>
+    <div class="projects">
+      <div class="project-card">
+        <h3>Weather iOS App</h3>
+        <p>Built with SwiftUI and OpenWeatherMap API. Daily & weekly forecasts with dynamic icons and graphs.</p>
+      </div>
+      <div class="project-card">
+        <h3>Watchlist iOS App</h3>
+        <p>Track and favorite shows/movies. Minimal SwiftUI design with local persistence.</p>
+      </div>
+      <div class="project-card">
+        <h3>Calculator</h3>
+        <p>A responsive calculator with clean layout and hover effects. Built using HTML, CSS, and JS.</p>
+      </div>
+      <div class="project-card">
+        <h3>Restart iOS App</h3>
+         <p>Designed a fluid onboarding experience with parallax effects and animated transitions. Built using SwiftUI.</p>
+      </div>
+      <div class="project-card">
+        <h3>Harry Potter Website</h3>
+        <p>A fan-made Harry Potter web project featuring a visually rich Hogwarts landing page. Showcases the full
+film series and cast, combining clean content structure with immersive visual storytelling.</p>
+      </div>
+      <div class="project-card">
+        <h3>Coffee-Inspired To-Do List</h3>
+        <p>An aesthetic to-do list app themed around warm coffee tones. Built with HTML, CSS, and a splash of caffeine-inspired design and has a clean UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 style="color: white;">Contact</h2>
+    <p style="margin-top: 15px;">Say hello at <a href="mailto:kaykanika@outlook.com">kaykanika@outlook.com</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Kanika. Designed with 🤍</p>
+  </footer>
+</body>
+</html>
